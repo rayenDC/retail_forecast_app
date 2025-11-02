@@ -31,4 +31,4 @@ Then open the left sidebar:
 
 ## Notes
 - If online loading fails (firewall/no internet), switch to **offline CSV** in the sidebar.
-- You can replace `sample_offline_fresh.csv` with your own sales export. Just keep the same columns.
+- You can replace `sample_offline_fresh.csv` with your own sales export. Just keep the same columns."# retail_forecast_app" 
